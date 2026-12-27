@@ -51,10 +51,10 @@ The first three run in production on a server I host myself.
 
 ## Tools I use
 
-| | |
-|---|---|
-| **AI** | Claude, OpenAI and Gemini APIs, MCP servers, tool use, RAG, evaluation, real-time voice |
-| **Backend** | Python, FastAPI, Flask, Django, PostgreSQL, Redis, SQL, C |
-| **Cloud and delivery** | AWS, Docker, GitHub Actions, Cloudflare, Linux |
+<table>
+<tr><td><b>AI</b></td><td>Claude, OpenAI and Gemini APIs, MCP servers, tool use, RAG, evaluation, real-time voice</td></tr>
+<tr><td><b>Backend</b></td><td>Python, FastAPI, Flask, Django, PostgreSQL, Redis, SQL, C</td></tr>
+<tr><td><b>Cloud and delivery</b></td><td>AWS, Docker, GitHub Actions, Cloudflare, Linux</td></tr>
+</table>
 
 **Get in touch:** [hello@somasundar.dev](mailto:hello@somasundar.dev) &nbsp;|&nbsp; [somasundar.dev](https://somasundar.dev)
