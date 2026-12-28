@@ -9,7 +9,7 @@ I'm a forward deployed engineer at KloudC in Connecticut. I work out the problem
 <a href="https://github.com/Sundar6264-ux/soma-voice-agent"><picture><source media="(max-width: 767px)" srcset="assets/voice-mobile.svg"><img src="assets/voice.svg" alt="Soma's AI, a real-time voice agent" width="100%"></picture></a>
 
 **[Soma's AI](https://github.com/Sundar6264-ux/soma-voice-agent)** answers questions about my work out loud, using only my resume. You can interrupt it, and a conversation costs about a cent a minute.
-<br><sub>Claude, AssemblyAI, Inworld, WebSockets, Asterisk</sub>
+<br><sub>AssemblyAI, Inworld, WebSockets, Asterisk</sub>
 
 <table>
 <tr>
@@ -17,7 +17,7 @@ I'm a forward deployed engineer at KloudC in Connecticut. I work out the problem
 <a href="https://github.com/Sundar6264-ux/tailorbird"><img src="assets/tailorbird-card.svg" alt="Tailorbird, AI resume tailoring" width="100%"></a>
 <br><b><a href="https://github.com/Sundar6264-ux/tailorbird">Tailorbird</a></b><br>
 Tailors a resume to each job description and tracks applications. 850+ resumes so far, at under 8 cents each.
-<br><sub>FastAPI, HTMX, Redis, SQLite, Claude</sub>
+<br><sub>FastAPI, HTMX, Redis, SQLite</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Sundar6264-ux/flockara-job-portal"><img src="assets/portal-card.svg" alt="Flockara Job Portal, job discovery and matching" width="100%"></a>
@@ -46,13 +46,13 @@ The first three run in production on a server I host myself.
 
 ## At work
 
-- **KloudC:** built a Claude assistant that answers a team's questions through 14 read-only reports, and an MCP server where AI drafts purchase orders and only a person can send them. For one client, replaced a 3-hour manual purchasing audit with an automated run of about 2 minutes.
+- **KloudC:** built an AI assistant that answers a team's questions through 14 read-only reports, and an MCP server where AI drafts purchase orders and only a person can send them. For one client, replaced a 3-hour manual purchasing audit with an automated run of about 2 minutes.
 - **Tata Consultancy Services:** one of 10 engineers on the C matching engine for commodities and derivatives at India's National Stock Exchange. The engine handles 5 to 6 million transactions a day, and I owned 3 of its 9 modules.
 
 ## Tools I use
 
 <table>
-<tr><td><b>AI</b></td><td>Claude, OpenAI and Gemini APIs, MCP servers, tool use, RAG, evaluation, real-time voice</td></tr>
+<tr><td><b>AI</b></td><td>LLM APIs (Claude, OpenAI), MCP servers, tool use, RAG, evaluation, real-time voice</td></tr>
 <tr><td><b>Backend</b></td><td>Python, FastAPI, Flask, Django, PostgreSQL, Redis, SQL, C</td></tr>
 <tr><td><b>Cloud and delivery</b></td><td>AWS, Docker, GitHub Actions, Cloudflare, Linux</td></tr>
 </table>
